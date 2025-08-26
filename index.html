@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+      <div class="calculator">
+        <input type="text" class="input" readonly>
+         <div class="cal-btn">
+      <button onclick="current='';document.querySelector('.input').value=current;">C</button>
+      <button onclick="current=current + '1';update();">1</button>
+      <button onclick="current=current + '2';update();">2</button>
+      <button onclick="current=current + '3';update();">3</button>
+      <button onclick="current=current + '4';update();">4</button>
+      <button onclick="current=current + '5';update();">5</button>
+      <button onclick="current=current + '6';update();">6</button>
+      <button onclick="current=current + '+';update();">+</button>
+      <button onclick="current=current + '7';update();">7</button>
+      <button onclick="current=current + '8';update();">8</button>
+      <button onclick="current=current + '9';update();">9</button>
+      <button onclick="current=current + '*';update();">*</button>
+      <button onclick="current=current + '0';update();">0</button>
+      <button onclick="try{current=(eval(current))}catch(e){current='Error'};update();">=</button>
+      <button onclick="current=current+'-';update();">-</button>
+      <button onclick="current=current + '/';update();">/</button>
+      <button onclick="current=current + '.';update();">.</button>
+    </div>
+     </div>
+
+  <script>
+    let current = '';
+    function update() {
+      document.querySelector('.input').value = current;
+    }
+  </script>
+</body>
+</html>
